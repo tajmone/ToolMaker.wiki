@@ -5,6 +5,7 @@ The ToolMaker suite consists of the following command line tools:
 - [LMK] — ListerMaker.
 - [PMK] — ParserMaker.
 - [SMK] — ScannerMaker.
+- [toolmake] — interactive helper to setup a ToolMaker subsystem.
 
 In this page I'll include the `-help` text of the CLI tools, with some extra comments to introduce what each tool does, which file extensions it's associated with, etc.
 Proper documentation of each tool will be further developed in independent documents (Wiki pages).
@@ -148,6 +149,19 @@ Options:
   -help                   this help information
 ```
 
+# Toolmake
+
+Related Wiki pages:
+
+- [Toolmake(1) man page] (also available in [html version][Toolmake(1) HTML])
+
+This tool is unavailable under Windows OS, so I couldn't provide the `-help` text at the moment.
+
+Description:
+
+> **Toolmake** is a facility to help you to create a SoftLab ToolMaker subsystem, i.e. **toolmake** will create the appropriate files for you in order to let you concentrate on the essential tasks when writing a ToolMaker subsystem.
+
+It's basically a wizard-like interactive command line tool to help you start a new ToolMaker project with the correct settings, scaffolding the project's directory structure and populating it with the essential files.
 
 <!-----------------------------------------------------------------------------
                                REFERENCE LINKS
@@ -159,5 +173,11 @@ Options:
 [LMK]: #lmk "Jump to LMK section"
 [PMK]: #pmk "Jump to PMK section"
 [SMK]: #smk "Jump to SMK section"
+[toolmake]: #toolmake "Jump to toolmake section"
+
+<!-- man page docs -->
+
+[Toolmake(1) man page]: https://github.com/tajmone/ToolMaker/wiki/man-Toolmake "Toolmake(1) man page on this Wiki"
+[Toolmake(1) HTML]: https://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/tajmone/ToolMaker/man-Toolmake.html "Toolmake(1) man page HTML Live Preview"
 
 <!-- EOF -->
