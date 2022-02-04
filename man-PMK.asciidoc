@@ -1,0 +1,129 @@
+= pmk(1) -- man page
+:author: SoftLab ab
+// :email: <tools@softlab.se>
+:revdate: 1995
+:revnumber: 2.1
+:revremark: AsciiDoc Port
+:version-label: ToolMaker
+:lang: en
+:doctype: article
+// TOC Settings:
+:toc: left
+// Disable TOC on GitHub Wiki:
+ifdef::env-github[]
+:!toc:
+endif::[]
+// Sections Numbering:
+:sectnums!:
+// Cross References:
+:idprefix:
+:xrefstyle: full
+// Misc Settings:
+:experimental: true
+:icons: font
+:linkattrs: true
+:reproducible: true
+:sectanchors: true
+// GitHub Settings for Admonitions Icons:
+ifdef::env-github[]
+:caution-caption: :fire:
+:important-caption: :heavy_exclamation_mark:
+:note-caption: :information_source:
+:tip-caption: :bulb:
+:warning-caption: :warning:
+endif::[]
+
+
+// Preamble
+// ========
+
+[NOTE]
+=================================================
+This document was converted from man page format to AsciiDoc by
+https://github.com/tajmone[Tristano Ajmone^,title="View Tristano's GitHub profile"]
+using pandoc on the original
+https://github.com/thoni56/ToolMaker/blob/master/src/pmk/pmk.1["`pmk.1`"] file from the source repository.
+
+Styles and formatting were adjusted according to need, but the original contents were left unaltered.
+=================================================
+
+[WARNING]
+=================================================
+The company SoftLab AB (Sweden) mentioned in this document no longer exists, it was sold in the late 90s.
+
+Any reference to the softlab.se web domain found in this document is unrelated to the SoftLab Rising company using the softlab.se domain today.
+
+If you have any questions regarding this software, please
+https://github.com/thoni56/ToolMaker/issues/new/[open an Issue on the upstream repository^].
+=================================================
+
+
+== NAME
+
+pmk -- ParserMaker, generate syntactical analysers
+
+
+== SYNOPSIS
+
+*pmk* [-help] [<option> ...] <file>
+
+
+== DESCRIPTION
+
+*pmk* is the ParserMaker component in SoftLab's ToolMaker kit.
+ParserMaker is a general and advanced tool for the construction and maintainance of language processors -- parsers.
+The ParserMaker system contains many facilities which makes it easy to use for various applications, facilities that are not common in similar systems.
+
+Input is a file describing the grammar to be recognized, semantic actions etc. and output is generated source files ready for compilation.
+
+ParserMaker is well integrated with the other components of the ToolMaker package.
+
+
+== ARGUMENTS
+
+file::
+  The name of the ParserMaker description file.
+  Default extension is _.pmk_.
+
+
+== OPTIONS
+
+-help::
+  Print a brief description of the parameters and the options.
+  For further information about options refer to the _ParserMaker Reference Manual_.
+
+
+== FILES
+
+<file>.tmk::
+  The ToolMaker Common Description file.
+  Contains common definitions for all the Makers in the ToolMaker package.
+  <file> is the name of the description file with any _.pmk_ extension removed.
+<file>.pml::
+  The list file produced by *pmk*.
+  <file> is the name of the description file with any _.pmk_ extension removed.
+<file>.pmt::
+  The intermediate tables produced used by *pmk*.
+  <file> is the name of the description file with any _.pmk_ extension removed.
+
+
+== SEE ALSO
+
+// @TODO: define attributes with conditional links to Wiki or HTML man pages,
+
+smk(1L), lmk(1L), toolmake(1L), imp(1L) +
+_ParserMaker Reference Manual_ (part of the _ToolMaker Reference Manual_)
+
+
+== AUTHOR
+
+// @TODO: disable mailto: link, or redirect it to upstream repository!
+
+Email to: tools@softlab.se
+
+
+== NOTES
+
+These manual pages corresponds to ToolMaker version 2.1.
+
+Copyright (C) 1989–1995, SoftLab ab.
