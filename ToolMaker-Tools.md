@@ -5,7 +5,7 @@ The ToolMaker suite consists of the following command line tools:
 - [LMK] — ListerMaker.
 - [PMK] — ParserMaker.
 - [SMK] — ScannerMaker.
-- [toolmake] — interactive helper to setup a ToolMaker subsystem.
+- [toolmake] — interactive initiator to setup a ToolMaker subsystem.
 
 In this page I'll include the `-help` text of the CLI tools, with some extra comments to introduce what each tool does, which file extensions it's associated with, etc.
 Proper documentation of each tool will be further developed in independent documents (Wiki pages).
@@ -171,7 +171,23 @@ Related Wiki pages:
 
 - [toolmake(1) man page] (also available in [html version][toolmake(1) HTML])
 
-This tool is unavailable under Windows OS, so I couldn't provide the `-help` text at the moment.
+
+```
+$ toolmake -help
+
+toolmake -- initiator for ToolMaker tools 2.1(12) (1997-07-28 17:57)
+
+Usage: toolmake [-[-]go|-[-]verbose|-help]... <name>
+
+Arguments:
+  <name>        -- for the subsystem
+
+Options:
+  -[-]go        -- quick toolmake with all defaults accepted (default: OFF)
+  -[-]verbose   -- verbose mode (default: OFF)
+  -help         -- this help
+```
+This tool is currently unavailable under Windows OS.
 
 Description:
 
