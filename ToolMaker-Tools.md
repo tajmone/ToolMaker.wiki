@@ -15,6 +15,10 @@ Proper documentation of each tool will be further developed in independent docum
 
 # IMP
 
+Related Wiki pages:
+
+- [imp(1) man page] (also available in [html version][imp(1) HTML])
+
 IMP (Incremental Macro Processor) is a macro tool, similar in function to `m4` and other similar tools.
 
 ```
@@ -41,6 +45,10 @@ Options:
 ```
 
 # LMK
+
+Related Wiki pages:
+
+- [lmk(1) man page] (also available in [html version][lmk(1) HTML])
 
 LMK (ListerMaker) generates a lister, i.e. modules handling input text and error messages.
 
@@ -70,6 +78,10 @@ Options:
 
 
 # PMK
+
+Related Wiki pages:
+
+- [pmk(1) man page] (also available in [html version][pmk(1) HTML])
 
 PMK (ParserMaker) is a parser generator, like `yacc` and other similar tools.
 
@@ -113,6 +125,10 @@ Options:
 
 # SMK
 
+Related Wiki pages:
+
+- [smk(1) man page] (also available in [html version][smk(1) HTML])
+
 SMK (ScannerMaker) is a lexical scanner (aka _lexer_) generator, like `lex` and other similar tools.
 
 
@@ -153,7 +169,7 @@ Options:
 
 Related Wiki pages:
 
-- [Toolmake(1) man page] (also available in [html version][Toolmake(1) HTML])
+- [toolmake(1) man page] (also available in [html version][toolmake(1) HTML])
 
 This tool is unavailable under Windows OS, so I couldn't provide the `-help` text at the moment.
 
@@ -177,7 +193,21 @@ It's basically a wizard-like interactive command line tool to help you start a n
 
 <!-- man page docs -->
 
-[Toolmake(1) man page]: https://github.com/tajmone/ToolMaker/wiki/man-Toolmake "Toolmake(1) man page on this Wiki"
-[Toolmake(1) HTML]: https://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/tajmone/ToolMaker/man-Toolmake.html "Toolmake(1) man page HTML Live Preview"
+[toolmake(1) man page]: https://github.com/tajmone/ToolMaker/wiki/man-Toolmake "toolmake(1) man page on this Wiki"
+[toolmake(1) HTML]: https://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/tajmone/ToolMaker/man-Toolmake.html "toolmake(1) man page HTML Live Preview"
+
+[imp(1) man page]: https://github.com/tajmone/ToolMaker/wiki/man-IMP "imp(1) man page on this Wiki"
+[imp(1) HTML]: https://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/tajmone/ToolMaker/man-IMP.html "imp(1) man page HTML Live Preview"
+
+[lmk(1) man page]: https://github.com/tajmone/ToolMaker/wiki/man-LMK "lmk(1) man page on this Wiki"
+[lmk(1) HTML]: https://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/tajmone/ToolMaker/man-LMK.html "lmk(1) man page HTML Live Preview"
+
+
+[pmk(1) man page]: https://github.com/tajmone/ToolMaker/wiki/man-PMK "pmk(1) man page on this Wiki"
+[pmk(1) HTML]: https://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/tajmone/ToolMaker/man-PMK.html "pmk(1) man page HTML Live Preview"
+
+
+[smk(1) man page]: https://github.com/tajmone/ToolMaker/wiki/man-SMK "smk(1) man page on this Wiki"
+[smk(1) HTML]: https://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/tajmone/ToolMaker/man-SMK.html "smk(1) man page HTML Live Preview"
 
 <!-- EOF -->
