@@ -1,6 +1,5 @@
 = smk(1) -- man page
 :author: SoftLab ab
-// :email: <tools@softlab.se>
 :revdate: 1995
 :revnumber: 2.1
 :revremark: AsciiDoc Port
@@ -111,9 +110,20 @@ file::
 
 == SEE ALSO
 
-// @TODO: define attributes with conditional links to Wiki or HTML man pages,
+// Preserve cross-document links on GitHub Wiki:
+ifdef::env-github[]
+:relfilesuffix:
+endif::[]
+ifndef::env-github[]
+:relfilesuffix: {outfilesuffix}
+endif::[]
+:imp1: link:./man-IMP{relfilesuffix}[imp(1L)]
+:lmk1: link:./man-LMK{relfilesuffix}[lmk(1L)]
+:pmk1: link:./man-PMK{relfilesuffix}[pmk(1L)]
+:smk1: link:./man-SMK{relfilesuffix}[smk(1L)]
+:toolmake1: link:./man-Toolmake{relfilesuffix}[toolmake(1L)]
 
-pmk(1L), lmk(1L), toolmake(1L), imp(1L) +
+{pmk1}, {lmk1}, {toolmake1}, {imp1} +
 _ScannerMaker Reference Manual_ (part of the _ToolMaker Reference Manual_)
 
 
@@ -124,9 +134,7 @@ Please contact SoftLab about bugs and enhancements.
 
 == AUTHOR
 
-// @TODO: disable mailto: link, or redirect it to upstream repository!
-
-Email to: tools@softlab.se
+Email to: [.line-through]#https://github.com/thoni56/ToolMaker[tools@softlab.se^,title="Email contact no longer valid!&#10;For questions about ToolMaker, open an Issue on the repoistory."]#
 
 
 == NOTES

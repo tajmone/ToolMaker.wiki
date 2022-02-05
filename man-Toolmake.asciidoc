@@ -1,6 +1,5 @@
 = Toolmake(1) -- man page
 :author: Reibert Arbring
-// :email: <tools@softlab.se>
 :revdate: 1995
 :revnumber: 2.1
 :revremark: AsciiDoc Port
@@ -169,8 +168,23 @@ See your _Toolmake Reference Manual_ for a detailed listing.
 
 == SEE ALSO
 
-*make*(1), *pmk*(1), *smk*(1), *lmk*(1), *imp*(1) +
+// Preserve cross-document links on GitHub Wiki:
+ifdef::env-github[]
+:relfilesuffix:
+endif::[]
+ifndef::env-github[]
+:relfilesuffix: {outfilesuffix}
+endif::[]
+:imp1: link:./man-IMP{relfilesuffix}[imp(1)]
+:lmk1: link:./man-LMK{relfilesuffix}[lmk(1)]
+:pmk1: link:./man-PMK{relfilesuffix}[pmk(1)]
+:smk1: link:./man-SMK{relfilesuffix}[smk(1)]
+
+make(1), {pmk1}, {smk1}, {lmk1}, {imp1} +
 _ToolMaker documentation_
+
+// @NOTE: Unlike the other man-pages, this one references them
+//        as (1), instead of (L1), so I preserved it as it was.
 
 
 == BUGS
@@ -181,7 +195,7 @@ Please contact SoftLab about bugs and wishes.
 == AUTHOR
 
 Reibert Arbring, SoftLab ab. +
-Email to: tools@softlab.se
+Email to: [.line-through]#https://github.com/thoni56/ToolMaker[tools@softlab.se^,title="Email contact no longer valid!&#10;For questions about ToolMaker, open an Issue on the repoistory."]#
 
 
 == NOTES
